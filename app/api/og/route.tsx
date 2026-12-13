@@ -22,7 +22,6 @@ export async function GET() {
           position: "relative",
         }}
       >
-        {/* Top gold accent bar */}
         <div
           style={{
             position: "absolute",
@@ -35,13 +34,11 @@ export async function GET() {
           }}
         />
 
-        {/* Header badge */}
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
           <div
             style={{
               display: "flex",
               alignItems: "center",
-              gap: "14px",
               padding: "10px 22px",
               borderRadius: "999px",
               border: "1px solid rgba(245, 158, 11, 0.45)",
@@ -52,25 +49,23 @@ export async function GET() {
               letterSpacing: "1px",
             }}
           >
-            {brand.shortName} • {brand.fullName}
+            {`${brand.shortName} • ${brand.fullName}`}
           </div>
-          <div style={{ fontSize: "20px", color: "#94A3B8", fontWeight: 600 }}>
-            Official Company Profile • {brand.foundedYear}
+          <div style={{ display: "flex", fontSize: "20px", color: "#94A3B8", fontWeight: 600 }}>
+            {`Official Company Profile • ${brand.foundedYear}`}
           </div>
         </div>
 
-        {/* Main headline & tagline */}
         <div style={{ display: "flex", flexDirection: "column", gap: "18px", maxWidth: "1040px" }}>
-          <div style={{ fontSize: "58px", fontWeight: 900, lineHeight: 1.12, color: "#FFFFFF", display: "flex", flexWrap: "wrap" }}>
-            <span>{brand.heroHeadline} </span>
-            <span style={{ color: "#FBBF24", marginLeft: "14px" }}>{brand.heroSubHeadline}</span>
+          <div style={{ fontSize: "56px", fontWeight: 900, lineHeight: 1.15, color: "#FFFFFF", display: "flex", flexWrap: "wrap", gap: "14px" }}>
+            <span>{brand.heroHeadline}</span>
+            <span style={{ color: "#FBBF24" }}>{brand.heroSubHeadline}</span>
           </div>
-          <div style={{ fontSize: "26px", lineHeight: 1.4, color: "#CBD5E1", maxWidth: "960px" }}>
+          <div style={{ display: "flex", fontSize: "26px", lineHeight: 1.4, color: "#CBD5E1", maxWidth: "960px" }}>
             {brand.tagline}
           </div>
         </div>
 
-        {/* Footer info */}
         <div
           style={{
             display: "flex",
@@ -81,9 +76,9 @@ export async function GET() {
             fontSize: "22px",
           }}
         >
-          <div style={{ color: "#FCD34D", fontWeight: 700 }}>www.virtudigital.my.id</div>
-          <div style={{ color: "#94A3B8" }}>
-            WhatsApp: {brand.whatsappDisplay} • 50+ Modul Custom
+          <div style={{ display: "flex", color: "#FCD34D", fontWeight: 700 }}>www.virtudigital.my.id</div>
+          <div style={{ display: "flex", color: "#94A3B8" }}>
+            {`WhatsApp: ${brand.whatsappDisplay} • 50+ Modul Custom`}
           </div>
         </div>
       </div>
